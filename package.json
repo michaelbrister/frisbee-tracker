@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@quasar/extras": "^2.1.0",
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "luxon": "^3.7.2",
     "pinia": "^4.1.1",
     "pocketbase": "^0.29.0",
